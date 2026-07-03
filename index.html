@@ -15,6 +15,14 @@
   <meta property="og:description" content="Fast MVPs, landing pages, Telegram bots, automation scripts." />
   <meta property="og:type" content="website" />
 
+  <!-- Runs before first paint to prevent theme flash (FOUC) -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('portfolio-theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -293,7 +301,7 @@
         <div class="contact__grid fade-in">
 
           <div class="contact__links">
-            <a href="mailto:vladrud100@gmail.com" class="contact-link">
+            <a href="mailto:vladuslavrw@gmail.com" class="contact-link">
               <span class="contact-link__icon">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -302,11 +310,11 @@
               </span>
               <span class="contact-link__text">
                 <strong>Email</strong>
-                <span>vladrud100@gmail.com</span>
+                <span>vladuslavrw@gmail.com</span>
               </span>
             </a>
 
-            <a href="https://t.me/caxarr" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <a href="https://t.me/caxarx" target="_blank" rel="noopener noreferrer" class="contact-link">
               <span class="contact-link__icon">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.31 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.838.942z"/>
@@ -314,7 +322,7 @@
               </span>
               <span class="contact-link__text">
                 <strong>Telegram</strong>
-                <span>@caxarr</span>
+                <span>@caxarx</span>
               </span>
             </a>
 
@@ -349,7 +357,7 @@
             </button>
             <p class="form-note">
               Або пишіть напряму в
-              <a href="https://t.me/caxarr" target="_blank" rel="noopener noreferrer">Telegram</a>
+              <a href="https://t.me/caxarx" target="_blank" rel="noopener noreferrer">Telegram</a>
               — це швидше.
             </p>
           </form>

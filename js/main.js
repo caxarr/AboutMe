@@ -57,19 +57,23 @@ onScroll(); // run once on load
 // ── Fade-in on scroll (Intersection Observer) ──
 const fadeEls = document.querySelectorAll('.fade-in');
 
-const observer = new IntersectionObserver(
-  entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target); // fire once only
-      }
-    });
-  },
-  { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-);
-
-fadeEls.forEach(el => observer.observe(el));
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(
+    entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+  fadeEls.forEach(el => observer.observe(el));
+} else {
+  // Fallback: make all elements immediately visible
+  fadeEls.forEach(el => el.classList.add('visible'));
+}
 
 // ── Mobile burger menu ────────────────────────
 const burger     = document.getElementById('burger');
@@ -127,7 +131,7 @@ form.addEventListener('submit', e => {
   const body     = encodeURIComponent(
     `Name: ${nameEl.value.trim()}\nEmail: ${emailEl.value.trim()}\n\n${messageEl.value.trim()}`
   );
-  window.location.href = `mailto:vladrud100@gmail.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:vladuslavrw@gmail.com?subject=${subject}&body=${body}`;
 });
 
 // ── Smooth scroll polyfill for older browsers ──
