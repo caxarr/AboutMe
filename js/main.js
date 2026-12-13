@@ -95,15 +95,16 @@ mobileLinks.forEach(link => {
   });
 });
 
-// ── Contact form ──────────────────────────────
+// ── Contact form (Web3Forms) ──────────────────
 const form = document.getElementById('contactForm');
 
-form.addEventListener('submit', e => {
+form.addEventListener('submit', async e => {
   e.preventDefault();
 
   const nameEl    = form.querySelector('#name');
   const emailEl   = form.querySelector('#email');
   const messageEl = form.querySelector('#message');
+  const submitBtn = form.querySelector('button[type="submit"]');
   let valid = true;
 
   [nameEl, emailEl, messageEl].forEach(el => el.classList.remove('error'));
@@ -126,12 +127,43 @@ form.addEventListener('submit', e => {
 
   if (!valid) return;
 
-  // Build mailto link as the form action (no backend needed)
-  const subject  = encodeURIComponent(`[Portfolio] Message from ${nameEl.value.trim()}`);
-  const body     = encodeURIComponent(
-    `Name: ${nameEl.value.trim()}\nEmail: ${emailEl.value.trim()}\n\n${messageEl.value.trim()}`
-  );
-  window.location.href = `mailto:vladuslavrw@gmail.com?subject=${subject}&body=${body}`;
+  const originalText = submitBtn.textContent;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Відправка...';
+
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        access_key: 'b5e1a805-6439-467b-a37f-5d7d3b220318',
+        subject: `Нова заявка на демо від ${nameEl.value.trim()}`,
+        from_name: 'Booklyn / vr.dev',
+        name: nameEl.value.trim(),
+        email: emailEl.value.trim(),
+        message: messageEl.value.trim()
+      })
+    });
+
+    const result = await response.json();
+
+    if (result.success) {
+      submitBtn.textContent = 'Заявку надіслано ✓';
+      form.reset();
+    } else {
+      throw new Error(result.message || 'Помилка відправки');
+    }
+  } catch (err) {
+    submitBtn.textContent = 'Помилка. Напишіть у Telegram';
+  } finally {
+    setTimeout(() => {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    }, 3500);
+  }
 });
 
 // ── Smooth scroll polyfill for older browsers ──

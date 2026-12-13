@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO -->
-  <title>Vladyslav Rudenko — Freelance Developer</title>
-  <meta name="description" content="Freelance developer specializing in MVPs, landing pages, Telegram bots, and automation. Stack: JavaScript/TypeScript, Python, C/C++." />
-  <meta name="keywords" content="freelance developer, MVP, Telegram bot, automation, JavaScript, TypeScript, Python, React" />
+  <title>Vladyslav Rudenko — Автоматизація запису та веб-рішення для бізнесу</title>
+  <meta name="description" content="Розробка Telegram-ботів для онлайн-запису 24/7, швидких лендінгів та автоматизації для барбершопів, студій краси та локального бізнесу." />
+  <meta name="keywords" content="Telegram бот для запису, автоматизація бізнесу, онлайн запис для барбершопу, лендінг для Instagram, Booklyn Bot" />
   <meta name="author" content="Vladyslav Rudenko" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Vladyslav Rudenko — Freelance Developer" />
-  <meta property="og:description" content="Fast MVPs, landing pages, Telegram bots, automation scripts." />
+  <meta property="og:title" content="Vladyslav Rudenko — Автоматизація запису для бізнесу" />
+  <meta property="og:description" content="Telegram-боти для запису 24/7 та швидкі сайти під ключ без щомісячних переплат за складні CRM." />
   <meta property="og:type" content="website" />
 
   <!-- Runs before first paint to prevent theme flash (FOUC) -->
@@ -36,9 +36,9 @@
       <a href="#hero" class="nav__logo">vr<span class="accent">.</span>dev</a>
 
       <ul class="nav__links">
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#skills">Навички</a></li>
-        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#about">Підхід</a></li>
+        <li><a href="#skills">Стек</a></li>
+        <li><a href="#projects">Рішення</a></li>
         <li><a href="#contact">Контакти</a></li>
       </ul>
 
@@ -46,7 +46,7 @@
         <button class="theme-toggle" id="themeToggle" aria-label="Перемкнути тему">
           <span class="theme-toggle__icon" id="themeIcon">☀️</span>
         </button>
-        <a href="#contact" class="btn btn--sm">Зв'язатися</a>
+        <a href="#contact" class="btn btn--sm">Замовити демо</a>
       </div>
 
       <!-- Mobile burger -->
@@ -58,9 +58,9 @@
     <!-- Mobile menu -->
     <div class="nav__mobile" id="mobileMenu">
       <ul>
-        <li><a href="#about" class="mobile-link">Про мене</a></li>
-        <li><a href="#skills" class="mobile-link">Навички</a></li>
-        <li><a href="#projects" class="mobile-link">Проєкти</a></li>
+        <li><a href="#about" class="mobile-link">Підхід</a></li>
+        <li><a href="#skills" class="mobile-link">Стек</a></li>
+        <li><a href="#projects" class="mobile-link">Рішення</a></li>
         <li><a href="#contact" class="mobile-link">Контакти</a></li>
       </ul>
     </div>
@@ -72,19 +72,19 @@
     <section class="hero" id="hero">
       <div class="container hero__inner">
         <div class="hero__content">
-          <p class="hero__greeting">Привіт, я</p>
+          <p class="hero__greeting">Автоматизація сфери послуг</p>
           <h1 class="hero__name">Vladyslav <span class="accent">Rudenko</span></h1>
           <p class="hero__role">
-            <span class="mono">Full-stack Developer</span>
-            &nbsp;|&nbsp; JS/TS · Python · C/C++
+            <span class="mono">Telegram Bots & Web</span>
+            &nbsp;|&nbsp; Онлайн-запис 24/7
           </p>
           <p class="hero__tagline">
-            Будую MVP, лендінги, Telegram-боти та автоматизацію&nbsp;—
-            швидко і з чистим кодом.
+            Переводжу запис клієнтів із хаосу в Direct та дзвінків у зручний
+            Telegram-бот. Запуск під ключ без щомісячних переплат за складні CRM.
           </p>
           <div class="hero__cta">
-            <a href="#contact" class="btn btn--primary">Зв'язатися</a>
-            <a href="#projects" class="btn btn--ghost">Переглянути проєкти</a>
+            <a href="#contact" class="btn btn--primary">Отримати безкоштовне демо</a>
+            <a href="#projects" class="btn btn--ghost">Подивитися рішення</a>
           </div>
         </div>
 
@@ -95,14 +95,15 @@
               <span class="dot dot--yellow"></span>
               <span class="dot dot--green"></span>
             </div>
-            <pre class="code-card__body"><code><span class="c-keyword">const</span> <span class="c-var">dev</span> = {
-  name: <span class="c-str">"Vladyslav"</span>,
-  focus: [
-    <span class="c-str">"MVP"</span>,
-    <span class="c-str">"automation"</span>,
-    <span class="c-str">"bots"</span>,
+            <pre class="code-card__body"><code><span class="c-keyword">const</span> <span class="c-var">bookingSystem</span> = {
+  product: <span class="c-str">"Booklyn Bot"</span>,
+  workTime: <span class="c-str">"24/7"</span>,
+  features: [
+    <span class="c-str">"auto-booking"</span>,
+    <span class="c-str">"reminders"</span>,
+    <span class="c-str">"no-crm-fees"</span>,
   ],
-  available: <span class="c-bool">true</span>,
+  readyInDays: <span class="c-bool">3</span>,
 };</code></pre>
           </div>
         </div>
@@ -116,41 +117,41 @@
     <!-- ── About ── -->
     <section class="section about" id="about">
       <div class="container">
-        <h2 class="section__title fade-in">Про мене</h2>
+        <h2 class="section__title fade-in">Чому це вигідно бізнесу</h2>
         <div class="about__grid fade-in">
           <div class="about__text">
             <p>
-              Студент університету на спеціальності CS/математика.
-              Пишу код не лише в навчальних цілях — беру реальні задачі
-              на фрилансі й доводжу їх до production.
+              Маю профільну технічну освіту (Computer Science та математика) і створюю
+              надійні цифрові інструменти для барбершопів, б'юті-студій та приватних майстрів.
             </p>
             <p>
-              Практикую <strong>AI-assisted development</strong>: використовую
-              сучасні інструменти для прискорення розробки, залишаючи контроль
-              якості та архітектурні рішення за собою.
+              Головна проблема ручного запису через Instagram Direct або телефон —
+              <strong>втрата до 30% клієнтів</strong>, які пишуть у неробочий час або не
+              хочуть чекати на відповідь адміністратора.
             </p>
             <p>
-              Фокус — <strong>швидкі MVP</strong> та автоматизація рутинних
-              процесів. Від ідеї до робочого прототипу — в найкоротші терміни.
+              Я налаштовую систему під ваш графік, прайс та майстрів: клієнт обирає
+              вільне вікно в 3 кліки прямо в Telegram, а ви отримуєте миттєве сповіщення
+              та порядок у розкладі.
             </p>
           </div>
 
           <ul class="about__facts">
             <li class="fact">
-              <span class="fact__icon">🎓</span>
-              <span>Студент, CS + математика</span>
-            </li>
-            <li class="fact">
               <span class="fact__icon">⚡</span>
-              <span>Швидкі MVP та прототипи</span>
+              <span>Запуск під ключ за 2–4 дні</span>
             </li>
             <li class="fact">
-              <span class="fact__icon">🤖</span>
-              <span>AI-assisted розробка</span>
+              <span class="fact__icon">💰</span>
+              <span>Без щомісячної плати за кожне крісло</span>
             </li>
             <li class="fact">
-              <span class="fact__icon">🌐</span>
-              <span>Remote / фриланс</span>
+              <span class="fact__icon">🛡️</span>
+              <span>Робота 24/7 на серверах у Європі</span>
+            </li>
+            <li class="fact">
+              <span class="fact__icon">🔔</span>
+              <span>Автонагадування клієнтам перед візитом</span>
             </li>
           </ul>
         </div>
@@ -160,36 +161,36 @@
     <!-- ── Skills ── -->
     <section class="section skills" id="skills">
       <div class="container">
-        <h2 class="section__title fade-in">Навички</h2>
+        <h2 class="section__title fade-in">Технології та інфраструктура</h2>
 
         <div class="skills__groups fade-in">
 
           <div class="skill-group">
-            <h3 class="skill-group__title">Frontend</h3>
+            <h3 class="skill-group__title">Боти та Backend</h3>
+            <div class="badges">
+              <span class="badge badge--python">Python</span>
+              <span class="badge badge--python">aiogram</span>
+              <span class="badge badge--python">FastAPI</span>
+              <span class="badge badge--db">PostgreSQL / SQLite</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group__title">Веб та лендінги</h3>
             <div class="badges">
               <span class="badge badge--js">JavaScript</span>
               <span class="badge badge--ts">TypeScript</span>
               <span class="badge badge--react">React</span>
-              <span class="badge">HTML / CSS</span>
+              <span class="badge">HTML5 / CSS3</span>
             </div>
           </div>
 
           <div class="skill-group">
-            <h3 class="skill-group__title">Backend</h3>
+            <h3 class="skill-group__title">Сервери та деплой</h3>
             <div class="badges">
-              <span class="badge badge--node">Node.js</span>
-              <span class="badge badge--python">Python</span>
-              <span class="badge badge--python">FastAPI</span>
-              <span class="badge badge--db">PostgreSQL</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">Системне / Інше</h3>
-            <div class="badges">
-              <span class="badge badge--c">C / C++</span>
+              <span class="badge">Linux (Ubuntu)</span>
+              <span class="badge">Docker</span>
               <span class="badge">Git</span>
-              <span class="badge">Linux</span>
               <span class="badge">Telegram Bot API</span>
             </div>
           </div>
@@ -201,182 +202,51 @@
     <!-- ── Projects ── -->
     <section class="section projects" id="projects">
       <div class="container">
-        <h2 class="section__title fade-in">Проєкти</h2>
+        <h2 class="section__title fade-in">Рішення для бізнесу</h2>
 
         <div class="projects__grid fade-in">
 
-          <!-- forest_fire_game -->
+          <!-- Booklyn Bot -->
           <article class="project-card project-card--featured">
             <div class="project-card__header">
-              <span class="project-card__tag">C · Algorithms</span>
+              <span class="project-card__tag">Основний продукт · 24/7</span>
               <a
-                href="https://github.com/caxarr/forest_fire_game"
+                href="https://t.me/caxarx"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="project-card__github"
-                aria-label="GitHub репозиторій"
+                aria-label="Запитати демо в Telegram"
+                title="Запитати демо"
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.31 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.838.942z"/>
                 </svg>
               </a>
             </div>
-            <h3 class="project-card__title">Forest Fire Simulation</h3>
+            <h3 class="project-card__title">Booklyn Bot — Онлайн-запис</h3>
             <p class="project-card__desc">
-              Симуляція лісової пожежі на базі <strong>cellular automaton</strong>.
-              Власна реалізація <strong>binary heap</strong> без стандартних контейнерів.
-              Консольна візуалізація в реальному часі.
-            </p>
-            <div class="project-card__tech">
-              <span>C</span>
-              <span>Cellular Automaton</span>
-              <span>Binary Heap</span>
-              <span>Algorithms</span>
-            </div>
-          </article>
-
-          <!-- Placeholder 2 -->
-          <article class="project-card project-card--placeholder">
-            <div class="project-card__header">
-              <span class="project-card__tag">Coming soon</span>
-            </div>
-            <h3 class="project-card__title">Telegram Bot</h3>
-            <p class="project-card__desc">
-              Бот для автоматизації з інтеграцією зовнішніх API.
-              Python · aiogram · PostgreSQL.
+              Telegram-бот для барбершопів, студій та приватних майстрів.
+              Вибір послуги, майстра, вільного часу, автоматичні нагадування
+              клієнтам за 2 години до запису та миттєві сповіщення власнику.
             </p>
             <div class="project-card__tech">
               <span>Python</span>
               <span>aiogram</span>
-              <span>PostgreSQL</span>
+              <span>Docker</span>
+              <span>24/7 Hosting</span>
             </div>
           </article>
 
-          <!-- Placeholder 3 -->
-          <article class="project-card project-card--placeholder">
+          <!-- Landing Page -->
+          <article class="project-card">
             <div class="project-card__header">
-              <span class="project-card__tag">Coming soon</span>
+              <span class="project-card__tag">Для шапки Instagram</span>
             </div>
-            <h3 class="project-card__title">Landing Page MVP</h3>
+            <h3 class="project-card__title">Сайт-візитівка та мультипосилання</h3>
             <p class="project-card__desc">
-              Швидкий лендінг для стартапу з формою заявки та
-              аналітикою. React · TypeScript · Vite.
+              Швидкий адаптивний сайт замість стандартних шаблонів: актуальний прайс,
+              фото робіт, карта проїзду, відгуки та кнопка миттєвого переходу в запис.
             </p>
             <div class="project-card__tech">
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>Vite</span>
-            </div>
-          </article>
-
-          <!-- Placeholder 4 -->
-          <article class="project-card project-card--placeholder">
-            <div class="project-card__header">
-              <span class="project-card__tag">Coming soon</span>
-            </div>
-            <h3 class="project-card__title">Automation Script</h3>
-            <p class="project-card__desc">
-              Скрипт для автоматизації парсингу та обробки даних.
-              Python · FastAPI · Playwright.
-            </p>
-            <div class="project-card__tech">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>Playwright</span>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Contact ── -->
-    <section class="section contact" id="contact">
-      <div class="container">
-        <h2 class="section__title fade-in">Контакти</h2>
-        <p class="contact__subtitle fade-in">
-          Є задача? Напишіть — відповідаю швидко.
-        </p>
-
-        <div class="contact__grid fade-in">
-
-          <div class="contact__links">
-            <a href="mailto:vladuslavrw@gmail.com" class="contact-link">
-              <span class="contact-link__icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="4" width="20" height="16" rx="2"/>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                </svg>
-              </span>
-              <span class="contact-link__text">
-                <strong>Email</strong>
-                <span>vladuslavrw@gmail.com</span>
-              </span>
-            </a>
-
-            <a href="https://t.me/caxarx" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span class="contact-link__icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.31 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.838.942z"/>
-                </svg>
-              </span>
-              <span class="contact-link__text">
-                <strong>Telegram</strong>
-                <span>@caxarx</span>
-              </span>
-            </a>
-
-            <a href="https://github.com/caxarr" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span class="contact-link__icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
-                </svg>
-              </span>
-              <span class="contact-link__text">
-                <strong>GitHub</strong>
-                <span>github.com/caxarr</span>
-              </span>
-            </a>
-          </div>
-
-          <form class="contact-form" id="contactForm" novalidate>
-            <div class="form-group">
-              <label for="name">Ім'я</label>
-              <input type="text" id="name" name="name" placeholder="Ваше ім'я" required />
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required />
-            </div>
-            <div class="form-group">
-              <label for="message">Повідомлення</label>
-              <textarea id="message" name="message" rows="4" placeholder="Опишіть вашу задачу..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary btn--full">
-              Надіслати
-            </button>
-            <p class="form-note">
-              Або пишіть напряму в
-              <a href="https://t.me/caxarx" target="_blank" rel="noopener noreferrer">Telegram</a>
-              — це швидше.
-            </p>
-          </form>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ── Footer ── -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span class="mono">vr<span class="accent">.</span>dev</span>
-      <span>© 2026 Vladyslav Rudenko</span>
-      <a href="https://github.com/caxarr" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
-</html>
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
